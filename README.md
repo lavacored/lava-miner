@@ -1,2 +1,1 @@
-# lava-miner
-Lava core official miner
+# Lava miner
